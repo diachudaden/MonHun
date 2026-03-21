@@ -1,45 +1,33 @@
-import React from "react";
+import './Header.css'
 
-function Header() {
+interface HeaderProps {
+    selected: 'Monsters' | 'Eggs' | 'Locations'
+    onSelect: (item: 'Monsters' | 'Eggs' | 'Locations') => void
+}
+
+function Header({ selected, onSelect }: HeaderProps) {
     return (
         <header>
-            <button>
-                Monsters
+            <button
+                className={selected === 'Monsters' ? 'active' : ''}
+                onClick={() => onSelect('Monsters')}
+            >
+                Monster
             </button>
-            <button>
-                Locations
+            <button
+                className={selected === 'Eggs' ? 'active' : ''}
+                onClick={() => onSelect('Eggs')}
+            >
+                Eggs
             </button>
-            <button>
-                Weapons
+            <button
+                className={selected === 'Locations' ? 'active' : ''}
+                onClick={() => onSelect('Locations')}
+            >
+                Location
             </button>
         </header>
-    );
-};
+    )
+}
 
-const styles = {
-    header: {
-        width: "100%",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        backgroundColor: "#1e293b",
-        padding: "15px 30px",
-        color: "white",
-        boxSizing: "border-box" as const,
-    },
-    logo: {
-        margin: 0,
-    },
-    menu: {
-        display: "flex",
-        listStyle: "none",
-        gap: "25px",
-        margin: 0,
-        padding: 0,
-    },
-    item: {
-        cursor: "pointer",
-    },
-};
-
-export default Header;
+export default Header
