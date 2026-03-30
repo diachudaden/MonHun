@@ -1,3 +1,6 @@
+import {locations} from '../data/Locations'
+import LocationItem from '../Items/LocationItem'
+
 function Locations() {
     return (
         <div style={{ textAlign: 'center' }}>
@@ -11,6 +14,13 @@ function Locations() {
                 marginTop: '2rem'
             }}>
                 <p>Location information will go here...</p>
+                <div className="row row-cols-1 row-cols-md-3 g-4">
+                    {locations.map((l) => (
+                        <div className="col" key={l.id}>
+                            <LocationItem location={l} />
+                        </div>
+                    ))}
+                </div>
             </div>
         </div>
     )

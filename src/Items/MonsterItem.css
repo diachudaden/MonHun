@@ -1,0 +1,18 @@
+.monster-card {
+    border: 1px solid #ccc;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 12px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+/* 🔥 HOVER EFFECT */
+.monster-card:hover {
+    background-color: #1f1f1f;
+    color: white;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+}

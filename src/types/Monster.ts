@@ -1,7 +1,12 @@
 export interface Monster {
-    id: number;
+    image: string;
+    id: string;
     name: string;
-    element: string;
     type: string;
-    threatLevel: number;
+    weaknesses: string[];
+    resistances: string[];
+    element?: string[];
+    size: 'small' | 'large' | 'elder';
+    habitats: string[];
+    threat_level: number;
 }

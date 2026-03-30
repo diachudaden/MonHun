@@ -10,7 +10,8 @@ function Header({ selected, onSelect }: HeaderProps) {
         <header>
             <button
                 className={selected === 'Monsters' ? 'active' : ''}
-                onClick={() => onSelect('Monsters')}
+                onClick={() => onSelect('Monsters')
+                }
             >
                 Monster
             </button>

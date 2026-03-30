@@ -1,3 +1,6 @@
+import { eggs } from "../data/Eggs"
+import EggItem from "../Items/EggItem"
+
 function Eggs() {
     return (
         <div style={{ textAlign: 'center' }}>
@@ -11,6 +14,13 @@ function Eggs() {
                 marginTop: '2rem'
             }}>
                 <p>Egg collection details will go here...</p>
+                <div className="row row-cols-1 row-cols-md-3 g-4">
+                    {eggs.map((e) => (
+                        <div className="col" key={e.id}>
+                            <EggItem egg={e} />
+                        </div>
+                    ))}
+                </div>
             </div>
         </div>
     )

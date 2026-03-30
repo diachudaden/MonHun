@@ -1,0 +1,40 @@
+import type { Monster } from "../types/Monster";
+
+export const monsters: Monster[] = [
+    {
+        image: 'src/images/rathalos.png',
+        id: 'rathalos',
+        name: 'Rathalos',
+        type: 'Flying Wyvern',
+        weaknesses: ['Water', 'Thunder'],
+        resistances: ['Fire'],
+        element: ['Fire'],
+        size: 'large',
+        habitats: ['Ancient Forest', 'Coral Highlands'],
+        threat_level: 5,
+    },
+    {
+        image: 'src/images/diablos.png',
+        id: 'diablos',
+        name: 'Diablos',
+        type: 'Flying Wyvern',
+        weaknesses: ['Water', 'Thunder', 'Ice'],
+        resistances: [],
+        element: ['Non elemental'],
+        size: 'large',
+        habitats: ['Desert'],
+        threat_level: 7,
+    },
+    {
+        image: 'src/images/anjanath.png',
+        id: 'anjanath',
+        name: 'Anjanath',
+        type: 'Brute Wyvern',
+        weaknesses: ['Water', 'Thunder'],
+        resistances: ['Fire'],
+        element: ['Fire'],
+        size: 'large',
+        habitats: ['Ancient Forest'],
+        threat_level: 4,
+    },
+];
